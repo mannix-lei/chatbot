@@ -2,6 +2,7 @@ const { Mistral } = require('@mistralai/mistralai');
 
 // 从环境变量获取API密钥
 const apiKey = process.env.MISTRAL_API_KEY;
+// redeploy
 
 if (!apiKey) {
     console.error('Error: MISTRAL_API_KEY environment variable is required');
